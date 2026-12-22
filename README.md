@@ -73,3 +73,14 @@ I'm Raissa, a Software Engineer with a strong focus on Backend Engineering, Full
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+## 📊Stats
+<div align="center">
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raissalst&theme=algolia&animation=load" width="96%" />
+
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=raissalst&theme=algolia&animation=load" width="48%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=raissalst&theme=algolia&animation=load" width="48%" />
+
+</div>
