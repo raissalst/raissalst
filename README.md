@@ -74,6 +74,8 @@ I'm Raissa, a Software Engineer with a strong focus on Backend Engineering, Full
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
+---
+
 ## 📊Stats
 <div align="center">
 
